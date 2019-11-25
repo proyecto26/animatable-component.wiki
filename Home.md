@@ -1,1 +1,1 @@
-Welcome to the animatable-component wiki!
+Welcome to the home of `<animatable/>` Web Component! 💫
