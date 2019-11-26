@@ -11,5 +11,6 @@ const WOBBLE: Keyframe[] = [
   { offset: 1, transform: 'translate(0) rotate(0deg)' }
 ];
 ```
+See the current animations in the project with TypeScript [here](https://github.com/proyecto26/animatable-component/tree/master/src/animations).
 
 Let us know new cool animations to add in the project, let's make more animations! 💯 
